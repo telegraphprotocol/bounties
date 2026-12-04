@@ -51,6 +51,8 @@ Every mission has one GitHub Issue covering the customer problem, example produc
 
 The Intent catalogue is a technical reference, **not the starting point for Season II participation**. Providers and Evaluators still compete on canonical shared Intents rather than separate copies for each mission. Contributions to other supported network Intents remain permitted under the published rules.
 
+> **Submission platform:** All bounty submissions must go through [Anjoman - Build, Earn, Evaluate, Explore & Docs](https://anjoman.ai/).
+
 ---
 
 ## Other Telegraph contribution opportunities
