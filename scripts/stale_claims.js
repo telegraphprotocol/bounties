@@ -29,7 +29,8 @@ module.exports = async function runStaleClaims({ github, context }) {
       const who = claim.user.toLowerCase();
       if (state.pendingSubmitters.some(u => u.toLowerCase() === who) || !claim.lastProgressAt) continue;
       let ageHours = (Date.now() - new Date(claim.lastProgressAt).getTime()) / 36e5;
-      const alreadyWarned = comments.some(c => isStaleWarningFor(c, claim.user, claim.claimedAt));
+      // One warning per quiet window: keyed on the last progress, which equals the claim time in the first window.
+      const alreadyWarned = comments.some(c => isStaleWarningFor(c, claim.user, claim.lastProgressAt));
 
       if (ageHours >= 72) {
         // Re-read immediately before mutation so a just-posted /progress or manual release is observed.
@@ -69,11 +70,11 @@ module.exports = async function runStaleClaims({ github, context }) {
           owner, repo, issue_number: issue.number, per_page: 100,
         });
       } else if (ageHours >= 48 && !alreadyWarned) {
-        const version = createHash('sha256').update(`${claim.user}:${claim.claimedAt}`).digest('hex').slice(0, 24);
+        const version = createHash('sha256').update(`${claim.user}:${claim.lastProgressAt}`).digest('hex').slice(0, 24);
         await recordTransition({
           owner, repo, issue_number: issue.number,
           github, source: `stale-warning:${version}`,
-          body: `<!-- telegraph-stale-warning claimant="${claim.user}" claimed_at="${claim.claimedAt}" -->\n@${claim.user}: this claim has had no \`/progress\` update for 48 hours. Post an update before 72 hours to keep the claim.`,
+          body: `<!-- telegraph-stale-warning claimant="${claim.user}" claimed_at="${claim.lastProgressAt}" -->\n@${claim.user}: this claim has had no \`/progress\` update for 48 hours. Post an update before 72 hours to keep the claim.`,
         });
       }
     }
