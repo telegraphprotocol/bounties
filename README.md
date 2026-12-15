@@ -31,9 +31,9 @@ Each mission has an official GitHub Issue for contribution opportunities, techni
 | 13 | Asset Management | [Join Asset Management](https://github.com/telegraphprotocol/bounties/issues/201) |
 | 14 | Web3 Native & DeFi | [Join Web3 Native & DeFi](https://github.com/telegraphprotocol/bounties/issues/202) |
 | 15 | Consumer Automation | [Join Consumer Automation](https://github.com/telegraphprotocol/bounties/issues/203) |
-| 16 | Business & Commerce | [Join Business & Commerce]({{ISSUE:business-commerce}}) |
-| 17 | Healthcare & Life Sciences | [Join Healthcare & Life Sciences]({{ISSUE:healthcare-life-sciences}}) |
-| 18 | Science & Engineering | [Join Science & Engineering]({{ISSUE:science-engineering}}) |
+| 16 | Business & Commerce | [Join Business & Commerce](https://github.com/telegraphprotocol/bounties/issues/266) |
+| 17 | Healthcare & Life Sciences | [Join Healthcare & Life Sciences](https://github.com/telegraphprotocol/bounties/issues/267) |
+| 18 | Science & Engineering | [Join Science & Engineering](https://github.com/telegraphprotocol/bounties/issues/268) |
 
 ## What you can contribute
 
