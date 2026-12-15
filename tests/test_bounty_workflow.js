@@ -120,6 +120,9 @@ async function testClaimantCanSubmit() {
   h.addComment(TRUSTED_BOT_LOGIN, '<!-- telegraph-claim user="alice" at="2026-10-05T00:00:00.000Z" reward_sha256="none" -->\nClaimed.');
   await h.command('alice', '/submit https://example.com/repo proof-request-123');
   assert(h.state.issue.labels.includes('status:review'));
+  // A list of evidence keeps its line breaks in the bot's record.
+  await h.command('alice', '/submit\n- https://example.com/repo\n- https://example.com/demo');
+  assert(h.state.comments.at(-1).body.endsWith('- https://example.com/repo\n- https://example.com/demo'));
 }
 
 async function testChangesReturnsToSameClaimant() {

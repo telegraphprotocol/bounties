@@ -88,6 +88,8 @@ Star the repositories if you find them useful.
 | Smart Contract Security | 1 × $150 | $150 |
 | **Total** | **8 awards** | **$3,000** |
 
+**Smart Contract Security — scope pending.** The challenge will open when the authorised contracts, source revision and private reporting instructions are confirmed. The $150 prize is reserved.
+
 The competition rewards the greatest valuable volume in each main track. Each contribution must pass independent qualification. See the [official rules](https://anjoman.ai/dashboard/hackathon/season-2/rules) for judging criteria, technical thresholds, submission requirements and appeals. Mission Issues coordinate work; they do not promise individual bounty payments. Existing funded GitHub bounties and protocol earnings have separate terms.
 
 ---
@@ -130,7 +132,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the detailed workflow. A claim or Git
 | Explore shared technical capabilities | [Canonical Intent catalogue](https://github.com/telegraphprotocol/bounties/blob/main/docs/INTENTS.md) |
 | Test consumer requests | [Telegraph MCP](https://anjoman.ai/dashboard/integrations) |
 | Explore rankings and completed epochs | [Explorer](https://anjoman.ai/dashboard/explore) |
-| Report a security vulnerability | [Private reporting instructions]({{SECURITY}}) |
+| Report a security vulnerability | [Private reporting instructions](SECURITY.md) |
 | Submit a competition entry | [Official submission form](https://anjoman.ai/dashboard/submit) |
 
 Provider recruitment listings (`opportunity:provider`) are for established services exploring onboarding. Their commercial process runs outside the bounty claim workflow.
