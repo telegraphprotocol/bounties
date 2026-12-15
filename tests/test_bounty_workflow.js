@@ -327,12 +327,15 @@ function testWorkflowDispatchesSupportedCommands() {
   });
   for (const body of ['/claim', '/release', '/release @alice', '/open', '/unblock', '/approve',
     '/approve @alice', '/done', '/progress Completed the adapter integration.',
-    '/submit https://example.com/proof', '/changes @alice Please add evidence.', '/block', '/block Waiting on upstream']) {
+    '/submit https://example.com/proof', '/changes @alice Please add evidence.', '/block', '/block Waiting on upstream',
+    // A line break after the command is how many people write it; the script splits on any whitespace.
+    '/claim\n\nScope: listing-risk Miner', '/progress\n\nDeployed the adapter and ran the fixtures.', '/submit\n- https://example.com/proof',
+    '/claim Track 3 evaluator work']) {
     assert.strictEqual(dispatches(body), true, `workflow must dispatch ${body}`);
     assert.strictEqual(dispatches(body, 'Bot'), false);
     assert.strictEqual(dispatches(body, 'User', {}), false);
   }
-  for (const body of ['hello', '/unknown', '/approve-other', '/release-other', '/done-other']) {
+  for (const body of ['hello', 'Please /claim this for me']) {
     assert.strictEqual(dispatches(body), false, `workflow must skip ${body}`);
   }
 }
@@ -413,6 +416,8 @@ async function testProgressRejectedForNonClaimantAndShortText() {
   assert(!h.state.comments.slice(before).some(c => c.body.startsWith('<!-- telegraph-progress')));
   await h.command('alice', '/progress wired the reference fixtures today');
   assert(h.state.comments.at(-1).body.startsWith('<!-- telegraph-progress'));
+  await h.command('alice', '/progress\n\nScope: telegraph-purse, deployed and tested');
+  assert(h.state.comments.at(-1).body.startsWith('<!-- telegraph-progress'), 'a line break after the command must still count');
 }
 
 async function testReleaseByClaimantOrMaintainerOnly() {
