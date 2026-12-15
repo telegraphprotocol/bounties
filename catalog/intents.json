@@ -2865,6 +2865,10 @@
     "class": "judgment",
     "on_network": true,
     "tier": "network",
+    "used_by_missions": [
+      "healthcare-life-sciences",
+      "science-engineering"
+    ],
     "intents": [
       {
         "name": "ACADEMIC_SEARCH_GENERAL",
@@ -2882,10 +2886,6 @@
         ],
         "onchain_ready": true
       }
-    ],
-    "used_by_missions": [
-      "healthcare-life-sciences",
-      "science-engineering"
     ]
   },
   {
@@ -2961,6 +2961,11 @@
     "class": "judgment",
     "on_network": true,
     "tier": "network",
+    "used_by_missions": [
+      "business-commerce",
+      "healthcare-life-sciences",
+      "science-engineering"
+    ],
     "intents": [
       {
         "name": "CONTENT_EXTRACTION_GENERAL",
@@ -2979,11 +2984,6 @@
         ],
         "onchain_ready": true
       }
-    ],
-    "used_by_missions": [
-      "business-commerce",
-      "healthcare-life-sciences",
-      "science-engineering"
     ]
   },
   {
@@ -3105,6 +3105,10 @@
     "class": "judgment",
     "on_network": true,
     "tier": "network",
+    "used_by_missions": [
+      "healthcare-life-sciences",
+      "science-engineering"
+    ],
     "intents": [
       {
         "name": "FACT_CHECK_GENERAL",
@@ -3121,10 +3125,6 @@
         ],
         "onchain_ready": true
       }
-    ],
-    "used_by_missions": [
-      "healthcare-life-sciences",
-      "science-engineering"
     ]
   },
   {
@@ -3346,6 +3346,9 @@
     "class": "judgment",
     "on_network": true,
     "tier": "network",
+    "used_by_missions": [
+      "business-commerce"
+    ],
     "intents": [
       {
         "name": "NEWS_SEARCH_GENERAL",
@@ -3362,9 +3365,6 @@
         ],
         "onchain_ready": true
       }
-    ],
-    "used_by_missions": [
-      "business-commerce"
     ]
   },
   {
@@ -3398,6 +3398,10 @@
     "class": "judgment",
     "on_network": true,
     "tier": "network",
+    "used_by_missions": [
+      "healthcare-life-sciences",
+      "science-engineering"
+    ],
     "intents": [
       {
         "name": "RESEARCH_QUERY_GENERAL",
@@ -3414,10 +3418,6 @@
         ],
         "onchain_ready": true
       }
-    ],
-    "used_by_missions": [
-      "healthcare-life-sciences",
-      "science-engineering"
     ]
   },
   {
@@ -3425,6 +3425,11 @@
     "class": "judgment",
     "on_network": true,
     "tier": "network",
+    "used_by_missions": [
+      "business-commerce",
+      "healthcare-life-sciences",
+      "science-engineering"
+    ],
     "intents": [
       {
         "name": "RESEARCH_SYNTHESIS_GENERAL",
@@ -3441,11 +3446,6 @@
         ],
         "onchain_ready": true
       }
-    ],
-    "used_by_missions": [
-      "business-commerce",
-      "healthcare-life-sciences",
-      "science-engineering"
     ]
   },
   {
@@ -3820,6 +3820,11 @@
     "class": "judgment",
     "on_network": true,
     "tier": "network",
+    "used_by_missions": [
+      "business-commerce",
+      "healthcare-life-sciences",
+      "science-engineering"
+    ],
     "intents": [
       {
         "name": "WEB_SEARCH_GENERAL",
@@ -3835,11 +3840,6 @@
         ],
         "onchain_ready": true
       }
-    ],
-    "used_by_missions": [
-      "business-commerce",
-      "healthcare-life-sciences",
-      "science-engineering"
     ]
   }
 ]
