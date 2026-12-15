@@ -8,8 +8,8 @@ Terms as this repository uses them. Protocol behaviour is defined by Telegraph i
 | **Family** | The name an adapter is registered on, and the prefix of the Intents under it: `FX_NOW` is the family of `FX_NOW_EUR`. A family has a kind of its own, and every Intent under it has the same kind. |
 | **Kind / class** | How the network scores an Intent: **deterministic** (one right answer, checked against truth sources), **judgment** (open-ended, scored by an adapter) or **hybrid** (both). The node decides it, and it decides what the Intent needs. |
 | **Category** | A group of related Intents, such as Climate & Weather. Evaluation scoring logic can be shared across a Category. |
-| **Mission** | One of the 15 Season II application goals. A mission composes several Intents. A mission is application logic, not a new Intent ([MISSIONS.md](MISSIONS.md)). |
-| **Season II / H2** | The hackathon proving ground built around the 15 missions. `source:h2` marks work that comes from it. H2 is one filter on the board, not the whole board ([H2.md](H2.md)). |
+| **Mission** | One of the 18 Season II application goals. A mission composes several Intents. A mission is application logic, not a new Intent ([MISSIONS.md](MISSIONS.md)). |
+| **Season II / H2** | The hackathon proving ground built around the 18 missions. `source:h2` marks work that comes from it. H2 is one filter on the board, not the whole board ([H2.md](H2.md)). |
 | **Miner / Provider** | A service that supplies intelligence for an Intent. The GitHub label stays `work:miner`; public text often says Provider. |
 | **Evaluator** | A party that measures how good supplied intelligence is so Miners can be ranked. |
 | **Canonical Evaluator** | The Evaluator the protocol currently recognises for an Intent. It is set by the protocol's own competition and verification, never by this repository or by catalogue metadata. |

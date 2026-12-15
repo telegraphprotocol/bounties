@@ -78,7 +78,7 @@ create_label "reward:unfunded" "C5DEF5" "No monetary/token reward is currently c
 create_label "reward:paid" "0E8A16" "Reward payout completed"
 
 # H2 missions
-for mission in exchange stablecoin institutional-markets legal conflict-intelligence resources-agriculture consumer-platform commodities personal-agent model-economy autonomous-systems mining-power asset-management web3-defi consumer-automation; do
+for mission in exchange stablecoin institutional-markets legal conflict-intelligence resources-agriculture consumer-platform commodities personal-agent model-economy autonomous-systems mining-power asset-management web3-defi consumer-automation business-commerce healthcare-life-sciences science-engineering; do
   create_label "mission:$mission" "EDEDED" "Season II mission: $mission"
 done
 

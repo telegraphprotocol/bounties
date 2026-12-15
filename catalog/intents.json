@@ -42,7 +42,8 @@
     "target_latency": "< 2s",
     "used_by_missions": [
       "institutional-markets",
-      "personal-agent"
+      "personal-agent",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -72,7 +73,9 @@
     "priority_score": 5,
     "description": "Evaluates freight and courier delivery coverage, weight limits, and hazardous material restrictions for target routes.",
     "target_latency": "< 600ms",
-    "used_by_missions": [],
+    "used_by_missions": [
+      "business-commerce"
+    ],
     "intents": [
       {
         "name": "CARRIER_SERVICEABILITY_GENERAL",
@@ -102,7 +105,8 @@
     "description": "Validates that software patch commits compile, resolve targeted defects, and introduce no regression side effects.",
     "target_latency": "< 10s",
     "used_by_missions": [
-      "model-economy"
+      "model-economy",
+      "science-engineering"
     ],
     "intents": [
       {
@@ -132,7 +136,8 @@
     "description": "Evaluates source code pull requests against internal architectural patterns, maintainability standards, and syntax rules.",
     "target_latency": "< 5s",
     "used_by_missions": [
-      "model-economy"
+      "model-economy",
+      "science-engineering"
     ],
     "intents": [
       {
@@ -193,7 +198,8 @@
     "description": "Parses and verifies legal contract milestone deliverables, payment terms, and vendor performance commitments.",
     "target_latency": "< 4s",
     "used_by_missions": [
-      "legal"
+      "legal",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -225,7 +231,8 @@
     "used_by_missions": [
       "institutional-markets",
       "legal",
-      "asset-management"
+      "asset-management",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -352,7 +359,8 @@
     "target_latency": "< 800ms",
     "used_by_missions": [
       "consumer-platform",
-      "consumer-automation"
+      "consumer-automation",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -387,7 +395,8 @@
       "stablecoin",
       "institutional-markets",
       "legal",
-      "commodities"
+      "commodities",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -566,7 +575,8 @@
       "stablecoin",
       "institutional-markets",
       "commodities",
-      "personal-agent"
+      "personal-agent",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -619,7 +629,8 @@
     "used_by_missions": [
       "resources-agriculture",
       "autonomous-systems",
-      "mining-power"
+      "mining-power",
+      "science-engineering"
     ],
     "intents": [
       {
@@ -681,7 +692,9 @@
     "priority_score": 7,
     "description": "Performs automated 3-way matching between invoice line items, purchase orders, and receiving dock receipts.",
     "target_latency": "< 3s",
-    "used_by_missions": [],
+    "used_by_missions": [
+      "business-commerce"
+    ],
     "intents": [
       {
         "name": "INVOICE_LEDGER_RECONCILE_GENERAL",
@@ -772,7 +785,8 @@
     "used_by_missions": [
       "conflict-intelligence",
       "resources-agriculture",
-      "commodities"
+      "commodities",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -804,7 +818,8 @@
     "target_latency": "< 2s",
     "used_by_missions": [
       "consumer-platform",
-      "consumer-automation"
+      "consumer-automation",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -871,7 +886,8 @@
       "conflict-intelligence",
       "commodities",
       "mining-power",
-      "asset-management"
+      "asset-management",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -1046,7 +1062,9 @@
     "priority_score": 5,
     "description": "Tracks real-time parcel checkpoint milestones, courier custody transfers, and delivery progress across logistics carriers.",
     "target_latency": "< 500ms",
-    "used_by_missions": [],
+    "used_by_missions": [
+      "business-commerce"
+    ],
     "intents": [
       {
         "name": "PACKAGE_STATUS_GENERAL",
@@ -1139,7 +1157,9 @@
     "priority_score": 7,
     "description": "Reconciles enterprise purchase orders with procurement approval workflows, vendor quotas, and budget allocations.",
     "target_latency": "< 2s",
-    "used_by_missions": [],
+    "used_by_missions": [
+      "business-commerce"
+    ],
     "intents": [
       {
         "name": "PURCHASE_ORDER_VERIFY_GENERAL",
@@ -1170,7 +1190,8 @@
     "description": "Runs automated test suite executions to confirm backward compatibility across modified service APIs and libraries.",
     "target_latency": "< 15s",
     "used_by_missions": [
-      "model-economy"
+      "model-economy",
+      "science-engineering"
     ],
     "intents": [
       {
@@ -1201,7 +1222,8 @@
     "target_latency": "< 3s",
     "used_by_missions": [
       "legal",
-      "asset-management"
+      "asset-management",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -1295,7 +1317,8 @@
       "institutional-markets",
       "legal",
       "conflict-intelligence",
-      "commodities"
+      "commodities",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -1394,7 +1417,8 @@
     "used_by_missions": [
       "resources-agriculture",
       "autonomous-systems",
-      "mining-power"
+      "mining-power",
+      "science-engineering"
     ],
     "intents": [
       {
@@ -1425,7 +1449,9 @@
     "priority_score": 5,
     "description": "Assesses predictive delay risk based on customs processing times, port congestion, weather conditions, and transport nodes.",
     "target_latency": "< 2s",
-    "used_by_missions": [],
+    "used_by_missions": [
+      "business-commerce"
+    ],
     "intents": [
       {
         "name": "SHIPMENT_DELAY_RISK_GENERAL",
@@ -1456,7 +1482,8 @@
     "used_by_missions": [
       "resources-agriculture",
       "commodities",
-      "personal-agent"
+      "personal-agent",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -1490,7 +1517,8 @@
     "target_latency": "< 500ms",
     "used_by_missions": [
       "consumer-platform",
-      "consumer-automation"
+      "consumer-automation",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -1522,7 +1550,8 @@
     "target_latency": "< 1s",
     "used_by_missions": [
       "mining-power",
-      "consumer-automation"
+      "consumer-automation",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -1586,7 +1615,8 @@
     "target_latency": "< 2s",
     "used_by_missions": [
       "personal-agent",
-      "autonomous-systems"
+      "autonomous-systems",
+      "science-engineering"
     ],
     "intents": [
       {
@@ -1790,7 +1820,9 @@
     "priority_score": 7,
     "description": "Audits vendor tax identifiers, compliance credentials, banking details, and sanctions list clearance.",
     "target_latency": "< 3s",
-    "used_by_missions": [],
+    "used_by_missions": [
+      "business-commerce"
+    ],
     "intents": [
       {
         "name": "VENDOR_VERIFY_GENERAL",
@@ -1884,7 +1916,8 @@
     "description": "Audits bin and pallet level stock counts, pick-and-pack allocations, and replenishment thresholds in fulfillment centers.",
     "target_latency": "< 1s",
     "used_by_missions": [
-      "autonomous-systems"
+      "autonomous-systems",
+      "business-commerce"
     ],
     "intents": [
       {
@@ -2074,7 +2107,8 @@
     "target_latency": "< 4s",
     "used_by_missions": [
       "personal-agent",
-      "model-economy"
+      "model-economy",
+      "science-engineering"
     ],
     "intents": [
       {
@@ -2260,7 +2294,9 @@
     "priority_score": 7,
     "description": "Extracts named entities (people, organizations, locations, dates) with character offsets from unstructured text.",
     "target_latency": "< 600ms",
-    "used_by_missions": [],
+    "used_by_missions": [
+      "healthcare-life-sciences"
+    ],
     "intents": [
       {
         "name": "ENTITY_EXTRACTION_GENERAL",
@@ -2492,7 +2528,9 @@
       "legal",
       "consumer-platform",
       "personal-agent",
-      "model-economy"
+      "model-economy",
+      "healthcare-life-sciences",
+      "science-engineering"
     ],
     "intents": [
       {
@@ -2686,7 +2724,8 @@
     "description": "Generates concise, factual executive summaries capturing primary themes of long-form source documents.",
     "target_latency": "< 3s",
     "used_by_missions": [
-      "personal-agent"
+      "personal-agent",
+      "healthcare-life-sciences"
     ],
     "intents": [
       {
@@ -2843,6 +2882,10 @@
         ],
         "onchain_ready": true
       }
+    ],
+    "used_by_missions": [
+      "healthcare-life-sciences",
+      "science-engineering"
     ]
   },
   {
@@ -2936,6 +2979,11 @@
         ],
         "onchain_ready": true
       }
+    ],
+    "used_by_missions": [
+      "business-commerce",
+      "healthcare-life-sciences",
+      "science-engineering"
     ]
   },
   {
@@ -3073,6 +3121,10 @@
         ],
         "onchain_ready": true
       }
+    ],
+    "used_by_missions": [
+      "healthcare-life-sciences",
+      "science-engineering"
     ]
   },
   {
@@ -3310,6 +3362,9 @@
         ],
         "onchain_ready": true
       }
+    ],
+    "used_by_missions": [
+      "business-commerce"
     ]
   },
   {
@@ -3359,6 +3414,10 @@
         ],
         "onchain_ready": true
       }
+    ],
+    "used_by_missions": [
+      "healthcare-life-sciences",
+      "science-engineering"
     ]
   },
   {
@@ -3382,6 +3441,11 @@
         ],
         "onchain_ready": true
       }
+    ],
+    "used_by_missions": [
+      "business-commerce",
+      "healthcare-life-sciences",
+      "science-engineering"
     ]
   },
   {
@@ -3771,6 +3835,11 @@
         ],
         "onchain_ready": true
       }
+    ],
+    "used_by_missions": [
+      "business-commerce",
+      "healthcare-life-sciences",
+      "science-engineering"
     ]
   }
 ]

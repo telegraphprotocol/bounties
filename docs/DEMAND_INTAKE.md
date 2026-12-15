@@ -2,6 +2,10 @@
 
 This repository is Telegraph's **public contribution queue**. Private Anjoman jobs, commercial records, payments and live protocol state remain in their respective authorized systems. H2 work uses `source:h2`; customer, mainnet, application, release and ongoing needs share the same reviewed queue.
 
+## Share a gap or opportunity
+
+Post in the relevant official mission Issue. Describe what the consumer wanted to accomplish, what intelligence or evaluation was missing or weak, and how another contributor can reproduce the result. Include safe inputs, actual and expected results, relevant ranking or epoch references where available and proposed improvements. Maintainers create and link any separate engineering ticket. Send security-sensitive findings through the approved private reporting channel.
+
 ## Two different requests
 
 - **Private customer/Anjoman job:** owned by the requesting account. Its prompt, documents, contact details, budget, files, provider or measurement diagnostics and job state stay in authorized systems. The customer may save a blocked request and opt into notification.

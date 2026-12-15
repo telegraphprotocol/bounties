@@ -1,5 +1,9 @@
 # Contributing
 
+## Contributing to Season II Part 2
+
+Start with one of the [18 missions](https://anjoman.ai/dashboard/hackathon/season-2/missions). Use its official Issue to discuss your scope, share findings, coordinate through the existing commands and provide evidence. Multiple participants can contribute to the same mission or shared Intent. A maintainer creates any additional tracking Issue that is needed. You can contribute working Miners, evaluation adapters and evaluation pool material independently. Install and use Telegraph MCP for a meaningful mission-related request. The [official Part 2 rules]({{RULES}}) explain qualification and final submissions.
+
 The fastest path is an existing bounty issue.
 
 ## 1. Pick `status:open`
@@ -73,7 +77,7 @@ Funded rewards follow the terms recorded when the active claim was created. The 
 
 ## Reporting a new gap
 
-Use the Issue chooser. Describe:
+Post it in the relevant official mission Issue; maintainers open any separate Issue. Describe:
 
 1. what useful outcome is blocked or what verified time-sensitive market coverage is missing;
 2. evidence that the gap is real;

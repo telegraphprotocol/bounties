@@ -226,5 +226,71 @@
       "COMMERCE_PURCHASE_VERIFY",
       "DELIVERY_WINDOW_VERIFY"
     ]
+  },
+  {
+    "id": "business-commerce",
+    "name": "Business & Commerce",
+    "core_intents": [
+      "CORPORATE_REGISTRY_LOOKUP",
+      "VENDOR_VERIFY",
+      "B2B_IDENTITY_ENRICHMENT",
+      "SANCTIONS_SCREENING_MATCH",
+      "WEB_SEARCH",
+      "CONTENT_EXTRACTION",
+      "LIVE_SHELF_PRICE",
+      "SKU_IN_STOCK",
+      "FX_NOW",
+      "SHIP_RATE_ETA",
+      "CONTRACT_OBLIGATION_AUDIT",
+      "PACKAGE_STATUS",
+      "DELIVERY_WINDOW_VERIFY",
+      "SHIPMENT_DELAY_RISK",
+      "CARRIER_SERVICEABILITY",
+      "WAREHOUSE_INVENTORY",
+      "LIVE_PORT_CONGESTION",
+      "PURCHASE_ORDER_VERIFY",
+      "INVOICE_LEDGER_RECONCILE",
+      "DOCUMENT_AUTHENTICITY",
+      "NEWS_SEARCH",
+      "RESEARCH_SYNTHESIS",
+      "MACRO_ECONOMIC_INDICATOR",
+      "REGULATORY_FILING_MONITOR",
+      "SLA_COMPLIANCE"
+    ]
+  },
+  {
+    "id": "healthcare-life-sciences",
+    "name": "Healthcare & Life Sciences",
+    "core_intents": [
+      "ACADEMIC_SEARCH",
+      "RESEARCH_QUERY",
+      "CONTENT_EXTRACTION",
+      "RESEARCH_SYNTHESIS",
+      "FACT_CHECK",
+      "WEB_SEARCH",
+      "ENTITY_EXTRACTION",
+      "QUESTION_ANSWERING",
+      "TEXT_SUMMARIZATION"
+    ]
+  },
+  {
+    "id": "science-engineering",
+    "name": "Science & Engineering",
+    "core_intents": [
+      "ACADEMIC_SEARCH",
+      "RESEARCH_QUERY",
+      "CONTENT_EXTRACTION",
+      "RESEARCH_SYNTHESIS",
+      "FACT_CHECK",
+      "WEB_SEARCH",
+      "QUESTION_ANSWERING",
+      "CODE_GENERATION",
+      "CODE_REVIEW",
+      "GRID_POWER_PRICE",
+      "SENSOR_TELEMETRY_VERIFY",
+      "CODE_PATCH_VERIFY",
+      "TASK_EXECUTION_QUALITY",
+      "REGRESSION_VERIFY"
+    ]
   }
 ]

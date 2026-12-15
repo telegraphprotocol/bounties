@@ -21,7 +21,7 @@ seed = load('seed/h2-bounties.json')
 family_names = {x['name'] for x in intents}
 assert len(family_names) == len(intents), 'Duplicate catalogue names'
 mission_ids = {m['id'] for m in missions}
-assert len(mission_ids) == len(missions) == 15, 'Mission catalogue must contain 15 unique missions'
+assert len(mission_ids) == len(missions) == 18, 'Mission catalogue must contain 18 unique missions'
 
 mission_by_id = {m['id']: m for m in missions}
 family_by_name = {x['name']: x for x in intents}

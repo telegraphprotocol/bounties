@@ -1,6 +1,6 @@
 # Season II Mission → Intent Map
 
-**15 commercial missions define the end states. Reusable Intents provide the intelligence underneath them.**
+**18 commercial missions define the end states. Reusable Intents provide the intelligence underneath them.**
 
 Apps build for missions. Miners and Evaluators build for Intents. The same Intent can power many missions.
 
@@ -244,5 +244,74 @@ Core starting Intents:
 - `PRODUCT_AUTHENTICITY`
 - `COMMERCE_PURCHASE_VERIFY`
 - `DELIVERY_WINDOW_VERIFY`
+
+> This map is a coordination baseline, not a hard whitelist. App builders may compose any relevant Telegraph Intents.
+
+## 16. Business & Commerce
+
+Core starting Intents:
+
+- `CORPORATE_REGISTRY_LOOKUP`
+- `VENDOR_VERIFY`
+- `B2B_IDENTITY_ENRICHMENT`
+- `SANCTIONS_SCREENING_MATCH`
+- `WEB_SEARCH`
+- `CONTENT_EXTRACTION`
+- `LIVE_SHELF_PRICE`
+- `SKU_IN_STOCK`
+- `FX_NOW`
+- `SHIP_RATE_ETA`
+- `CONTRACT_OBLIGATION_AUDIT`
+- `PACKAGE_STATUS`
+- `DELIVERY_WINDOW_VERIFY`
+- `SHIPMENT_DELAY_RISK`
+- `CARRIER_SERVICEABILITY`
+- `WAREHOUSE_INVENTORY`
+- `LIVE_PORT_CONGESTION`
+- `PURCHASE_ORDER_VERIFY`
+- `INVOICE_LEDGER_RECONCILE`
+- `DOCUMENT_AUTHENTICITY`
+- `NEWS_SEARCH`
+- `RESEARCH_SYNTHESIS`
+- `MACRO_ECONOMIC_INDICATOR`
+- `REGULATORY_FILING_MONITOR`
+- `SLA_COMPLIANCE`
+
+> This map is a coordination baseline, not a hard whitelist. App builders may compose any relevant Telegraph Intents.
+
+## 17. Healthcare & Life Sciences
+
+Core starting Intents:
+
+- `ACADEMIC_SEARCH`
+- `RESEARCH_QUERY`
+- `CONTENT_EXTRACTION`
+- `RESEARCH_SYNTHESIS`
+- `FACT_CHECK`
+- `WEB_SEARCH`
+- `ENTITY_EXTRACTION`
+- `QUESTION_ANSWERING`
+- `TEXT_SUMMARIZATION`
+
+> This map is a coordination baseline, not a hard whitelist. App builders may compose any relevant Telegraph Intents.
+
+## 18. Science & Engineering
+
+Core starting Intents:
+
+- `ACADEMIC_SEARCH`
+- `RESEARCH_QUERY`
+- `CONTENT_EXTRACTION`
+- `RESEARCH_SYNTHESIS`
+- `FACT_CHECK`
+- `WEB_SEARCH`
+- `QUESTION_ANSWERING`
+- `CODE_GENERATION`
+- `CODE_REVIEW`
+- `GRID_POWER_PRICE`
+- `SENSOR_TELEMETRY_VERIFY`
+- `CODE_PATCH_VERIFY`
+- `TASK_EXECUTION_QUALITY`
+- `REGRESSION_VERIFY`
 
 > This map is a coordination baseline, not a hard whitelist. App builders may compose any relevant Telegraph Intents.

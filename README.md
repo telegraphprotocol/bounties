@@ -2,60 +2,99 @@
 
 <img src="assets/social-preview.png" alt="Telegraph Bounties" width="100%">
 
-## Season II — 15 commercial missions. Three tracks.
+## Season II · Part 2
 
-**Start with a real customer problem and work backwards.** Choose a mission, build something people would use, and supply or evaluate the intelligence it needs. The aim is working applications powered by useful, measurable intelligence—not disconnected registrations or technical tasks.
+**17 December 2026 – 1 January 2027 · $3,000 in prizes · 18 missions**
 
-Every mission has one GitHub Issue covering the customer problem, example products, shared Intents, Provider and Evaluator opportunities, integration references, acceptance criteria, judging, growth and submissions. **A participant or team can work in one, two or all three tracks.** Multiple independent teams can enter the same mission or Intent; claims are not exclusive.
+Connect useful, working Miners, develop evaluation adapters and contribute evaluation pool material. Choose a mission, explore what consumers need and work with other contributors to expand what Telegraph can accomplish. Every independently qualified contribution increases your chances of winning.
 
-### The 15 mission workspaces
+[Official campaign]({{PART2}}) · [Rules, judging and prizes]({{RULES}}) · [Install Telegraph MCP](https://anjoman.ai/dashboard/integrations)
+
+## The 18 mission workspaces
+
+Each mission has an official GitHub Issue for contribution opportunities, technical references, collaboration, progress and review. You can work across several missions and tracks. Claims are non-exclusive.
 
 | # | Mission | GitHub Issue |
 |---|---|---|
-| 01 | Exchange | [Build and power Exchange](https://github.com/telegraphprotocol/bounties/issues/189) |
-| 02 | Stablecoin | [Build and power Stablecoin](https://github.com/telegraphprotocol/bounties/issues/190) |
-| 03 | Institutional Markets | [Build and power Institutional Markets](https://github.com/telegraphprotocol/bounties/issues/191) |
-| 04 | Legal | [Build and power Legal](https://github.com/telegraphprotocol/bounties/issues/192) |
-| 05 | Conflict Intelligence | [Build and power Conflict Intelligence](https://github.com/telegraphprotocol/bounties/issues/193) |
-| 06 | Resources & Agriculture | [Build and power Resources & Agriculture](https://github.com/telegraphprotocol/bounties/issues/194) |
-| 07 | Consumer Platform | [Build and power Consumer Platform](https://github.com/telegraphprotocol/bounties/issues/195) |
-| 08 | Commodities | [Build and power Commodities](https://github.com/telegraphprotocol/bounties/issues/196) |
-| 09 | Personal Agent | [Build and power Personal Agent](https://github.com/telegraphprotocol/bounties/issues/197) |
-| 10 | Model Economy | [Build and power Model Economy](https://github.com/telegraphprotocol/bounties/issues/198) |
-| 11 | Autonomous Systems | [Build and power Autonomous Systems](https://github.com/telegraphprotocol/bounties/issues/199) |
-| 12 | Mining & Power | [Build and power Mining & Power](https://github.com/telegraphprotocol/bounties/issues/200) |
-| 13 | Asset Management | [Build and power Asset Management](https://github.com/telegraphprotocol/bounties/issues/201) |
-| 14 | Web3 Native & DeFi | [Build and power Web3 Native & DeFi](https://github.com/telegraphprotocol/bounties/issues/202) |
-| 15 | Consumer Automation | [Build and power Consumer Automation](https://github.com/telegraphprotocol/bounties/issues/203) |
+| 01 | Exchange | [Join Exchange](https://github.com/telegraphprotocol/bounties/issues/189) |
+| 02 | Stablecoin | [Join Stablecoin](https://github.com/telegraphprotocol/bounties/issues/190) |
+| 03 | Institutional Markets | [Join Institutional Markets](https://github.com/telegraphprotocol/bounties/issues/191) |
+| 04 | Legal | [Join Legal](https://github.com/telegraphprotocol/bounties/issues/192) |
+| 05 | Conflict Intelligence | [Join Conflict Intelligence](https://github.com/telegraphprotocol/bounties/issues/193) |
+| 06 | Resources & Agriculture | [Join Resources & Agriculture](https://github.com/telegraphprotocol/bounties/issues/194) |
+| 07 | Consumer Platform | [Join Consumer Platform](https://github.com/telegraphprotocol/bounties/issues/195) |
+| 08 | Commodities | [Join Commodities](https://github.com/telegraphprotocol/bounties/issues/196) |
+| 09 | Personal Agent | [Join Personal Agent](https://github.com/telegraphprotocol/bounties/issues/197) |
+| 10 | Model Economy | [Join Model Economy](https://github.com/telegraphprotocol/bounties/issues/198) |
+| 11 | Autonomous Systems | [Join Autonomous Systems](https://github.com/telegraphprotocol/bounties/issues/199) |
+| 12 | Mining & Power | [Join Mining & Power](https://github.com/telegraphprotocol/bounties/issues/200) |
+| 13 | Asset Management | [Join Asset Management](https://github.com/telegraphprotocol/bounties/issues/201) |
+| 14 | Web3 Native & DeFi | [Join Web3 Native & DeFi](https://github.com/telegraphprotocol/bounties/issues/202) |
+| 15 | Consumer Automation | [Join Consumer Automation](https://github.com/telegraphprotocol/bounties/issues/203) |
+| 16 | Business & Commerce | [Join Business & Commerce]({{ISSUE:business-commerce}}) |
+| 17 | Healthcare & Life Sciences | [Join Healthcare & Life Sciences]({{ISSUE:healthcare-life-sciences}}) |
+| 18 | Science & Engineering | [Join Science & Engineering]({{ISSUE:science-engineering}}) |
 
-[See the mission catalogue on Anjoman](https://anjoman.ai/dashboard/hackathon/season-2/missions) · [Official rules, scoring and prizes](https://anjoman.ai/dashboard/hackathon/season-2/rules) · [Telegraph docs](https://anjoman.ai/docs)
+## What you can contribute
 
-### How to take part
+### Miners / Providers
 
-1. **Pick a mission.** Read its Issue to understand the customer, outcome, example builds and relevant intelligence. Choose your own useful approach; the examples are not exclusive assignments.
-2. **Build across the tracks you want to enter.** Apps & Agents produce working products and paid Telegraph consumption. Miners / Providers supply intelligence for the mission's canonical Intents. Evaluators contribute the truth sources, material or adapters that those Intents actually need. One person or team may contribute across all three, with distinct qualifying evidence for each entry.
-3. **Work with the shared network.** An Intent can appear in several missions, but remains one canonical capability with shared Providers, evaluation and ranking. Use the live node schemas and current documentation rather than inventing Intent names or requirements.
-4. **Share your work in the mission Issue.** Read recent comments, post your scope, use `/claim`, and post `/progress <update>` at least every 72 hours while claimed. Others may work on the same product, mission or Intent independently. Comments make progress, lessons and collaboration visible; nobody receives exclusive rights by claiming first.
-5. **Show what works.** Provide runnable code or an endpoint, a useful result, genuine Telegraph calls and accounting evidence where relevant, test cases (including a failure case), cost per completed outcome and clear limitations. Publish a demo and invite independent feedback in line with the official organic-growth rules.
-6. **Submit correctly.** Use `/submit <links and evidence>` to record your contribution in GitHub. Provider registrations and evaluation material are submitted through their respective Anjoman flows. **The final competition entry must also be submitted through the official Season II form** when available; a GitHub comment is not a final hackathon entry.
+Connect as many useful, working Miners as you can. Bring independent models, APIs, datasets and tools into Telegraph, expand intelligence coverage and introduce more choice and competition wherever providers already exist.
 
-**November 20** is the community progress showcase. **December 1, 2026, 23:59 UTC** is the main competition submission deadline. Read the [official rules](https://anjoman.ai/dashboard/hackathon/season-2/rules) for eligibility, scoring, growth requirements and prizes. In addition to prizes, eligible Providers and Evaluators may earn from qualifying network activity, and applications may generate revenue if customers adopt them. Earnings are not guaranteed.
+### Evaluator Adapters
 
-### Three tracks, one mission
+Develop adapters that measure intelligence quality accurately and consistently. Expand the tasks Telegraph can evaluate and improve existing measurements.
 
-| Track | What to deliver | Where the work goes |
-|---|---|---|
-| **Apps & Agents** | A useful application or agent making genuine paid requests or sales through Telegraph, with a reproducible outcome | [Build and integration docs](https://anjoman.ai/docs) · [Anjoman Apps](https://anjoman.ai/dashboard/apps) · Official Season II submission |
-| **Miners / Providers** | A working service for a supported canonical Intent, registered and tested on the network | [Miner documentation](https://anjoman.ai/docs/miners/miner-registration) · [Explorer](https://anjoman.ai/dashboard/explore) |
-| **Evaluators** | Valid evaluation material, a truth source or a compatible adapter as required by the Intent's actual scoring path | [Anjoman Evaluate](https://anjoman.ai/dashboard/eval) · [Evaluation guidance](https://anjoman.ai/docs/scoring/contribute-evaluation-data) |
+### Evaluation Pool Material
 
-The Intent catalogue is a technical reference, **not the starting point for Season II participation**. Providers and Evaluators still compete on canonical shared Intents rather than separate copies for each mission. Contributions to other supported network Intents remain permitted under the published rules.
+Contribute accurate, diverse evaluation questions, references, answers and other supported material. Expand the cases and conditions under which intelligence is assessed.
+
+You can enter several tracks and contribute to several missions. Each qualified contribution counts once. Collaborate with other participants and combine complementary work.
+
+## How to take part
+
+1. Choose a mission and read its official Issue.
+2. Install Telegraph MCP and try a real consumer request within that mission.
+3. Connect working Miners, develop evaluation adapters or contribute evaluation pool material. You can work independently or collaborate across tracks.
+4. Use `/claim` to coordinate your work, `/progress <update>` at least every 72 hours while claimed, and `/submit <links and evidence>` when a contribution is ready for review. A maintainer records feedback or approval; the mission remains open for other contributors.
+5. Register Miners and submit evaluation work through the supported Anjoman flows. Include test evidence, actual results, reproducible instructions and meaningful MCP usage in your final entry.
+6. [Submit your final entry]({{SUBMIT}}) by **1 January 2027, 23:59 UTC**. A GitHub comment or approval does not complete your competition entry.
+
+## Make the most of your participation
+
+Think about what a person, business or agent wants to accomplish within your mission. Try real requests through Telegraph MCP, inspect completed epochs and evaluation results, and test top-ranked Miners with new inputs. Find missing intelligence, weak results and opportunities to improve evaluation. Share reproducible findings in your mission and work with others to resolve them.
+
+You can also bring new intelligence, adapters and evaluation material into Telegraph at any time. Existing supply is an opportunity to introduce more choice and competition. You do not need to find a gap before contributing or wait for an epoch to finish. Test each contribution and keep improving it.
+
+Every useful, working contribution that passes independent review increases your chances of winning.
+
+## Get started with Telegraph MCP
+
+Install Telegraph MCP using the [official instructions](https://anjoman.ai/dashboard/integrations). Connect it to a supported client, use it for a real objective in your mission and include reproducible evidence of that request in your submission. Use the supported network and payment mode with a clear spending limit. Keep credentials and private data secure.
+
+Explore the official installation and distribution channels. Install and test the integrations relevant to your work, share useful feedback and help other builders get connected.
+
+[Telegraph MCP on GitHub](https://github.com/telegraphprotocol/telegraph-mcp) · [Telegraph Bounties on GitHub](https://github.com/telegraphprotocol/bounties)
+
+Star the repositories if you find them useful.
+
+## Prizes
+
+| Track | Prizes | Total |
+|---|---:|---:|
+| Miners / Providers | 3 × $500 | $1,500 |
+| Evaluator Adapters | 2 × $375 | $750 |
+| Evaluation Pool Material | 2 × $300 | $600 |
+| Smart Contract Security | 1 × $150 | $150 |
+| **Total** | **8 awards** | **$3,000** |
+
+The competition rewards the greatest valuable volume in each main track. Each contribution must pass independent qualification. See the [official rules]({{RULES}}) for judging criteria, technical thresholds, submission requirements and appeals. Mission Issues coordinate work; they do not promise individual bounty payments. Existing funded GitHub bounties and protocol earnings have separate terms.
 
 ---
 
 ## Other Telegraph contribution opportunities
 
-This repository also tracks customer, mainnet, protocol, tooling, security and release-coverage work beyond the fifteen Season II missions. Those issues remain available and retain their existing claims and review histories. The mission-first presentation does not invalidate earlier contributions or change competition eligibility.
+This repository also tracks customer, mainnet, protocol, tooling, security and release-coverage work beyond the 18 Season II missions. Those issues remain available and retain their existing claims and review histories. The mission-first presentation does not invalidate earlier contributions or change competition eligibility.
 
 | Work | What it covers | Label |
 |---|---|---|
@@ -84,14 +123,15 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the detailed workflow. A claim or Git
 
 | I want to… | Go to |
 |---|---|
-| Enter Season II | [The 15 mission Issues](#the-15-mission-workspaces) |
-| Find a general high-priority task | [P0 bounties](../../issues?q=is%3Aissue+is%3Aopen+label%3Apriority%3Ap0+label%3Astatus%3Aopen) |
-| Find a small general task | [Good first bounties](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+bounty%22+label%3Astatus%3Aopen) |
-| Contribute outside the fifteen missions | [Miner work](../../issues?q=is%3Aissue+is%3Aopen+label%3Awork%3Aminer) · [Evaluator work](../../issues?q=is%3Aissue+is%3Aopen+label%3Awork%3Aevaluator) · [Customer gaps](../../issues?q=is%3Aissue+is%3Aopen+label%3Asource%3Acustomer) |
-| Report a new gap | [Open an Issue](../../issues/new/choose) |
-| Cover an important AI release | [Release coverage](docs/RELEASE_COVERAGE.md) |
-| Explore the canonical Intent catalogue | [Intents](docs/INTENTS.md) · [Mission mapping](docs/MISSIONS.md) · [Reuse map](docs/NETWORK_MAP.md) |
-| Find documentation | [Docs index](docs/README.md) · [Glossary](docs/GLOSSARY.md) · [Integration](docs/INTEGRATION.md) |
+| Enter Part 2 | [Choose a mission](https://anjoman.ai/dashboard/hackathon/season-2/missions) |
+| Connect a Miner | [Miner integration and registration](https://anjoman.ai/docs/miners/miner-registration) |
+| Contribute evaluation | [Evaluation documentation and submission](https://anjoman.ai/dashboard/eval) |
+| Discover a gap or share a finding | The relevant official mission Issue above |
+| Explore shared technical capabilities | [Canonical Intent catalogue](https://github.com/telegraphprotocol/bounties/blob/main/docs/INTENTS.md) |
+| Test consumer requests | [Telegraph MCP](https://anjoman.ai/dashboard/integrations) |
+| Explore rankings and completed epochs | [Explorer](https://anjoman.ai/dashboard/explore) |
+| Report a security vulnerability | [Private reporting instructions]({{SECURITY}}) |
+| Submit a competition entry | [Official submission form]({{SUBMIT}}) |
 
 Provider recruitment listings (`opportunity:provider`) are for established services exploring onboarding. Their commercial process runs outside the bounty claim workflow.
 
@@ -111,7 +151,7 @@ Live board commands need the [GitHub CLI](https://cli.github.com/) signed in (`g
 ```bash
 ./tb next
 ./tb claim 189
-./tb progress 189 "Working on a paid Exchange listing-risk flow."
+./tb progress 189 "Testing working Exchange intelligence and sharing results."
 ./tb submit 189 "https://github.com/you/project — live demo and Telegraph receipts"
 ```
 
