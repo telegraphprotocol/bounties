@@ -8,7 +8,7 @@
 
 Connect useful, working Miners, develop evaluation adapters and contribute evaluation pool material. Choose a mission, explore what consumers need and work with other contributors to expand what Telegraph can accomplish. Every independently qualified contribution increases your chances of winning.
 
-[Official campaign]({{PART2}}) · [Rules, judging and prizes]({{RULES}}) · [Install Telegraph MCP](https://anjoman.ai/dashboard/integrations)
+[Official campaign](https://anjoman.ai/dashboard/hackathon/season-2) · [Rules, judging and prizes](https://anjoman.ai/dashboard/hackathon/season-2/rules) · [Install Telegraph MCP](https://anjoman.ai/dashboard/integrations)
 
 ## The 18 mission workspaces
 
@@ -58,7 +58,7 @@ You can enter several tracks and contribute to several missions. Each qualified 
 3. Connect working Miners, develop evaluation adapters or contribute evaluation pool material. You can work independently or collaborate across tracks.
 4. Use `/claim` to coordinate your work, `/progress <update>` at least every 72 hours while claimed, and `/submit <links and evidence>` when a contribution is ready for review. A maintainer records feedback or approval; the mission remains open for other contributors.
 5. Register Miners and submit evaluation work through the supported Anjoman flows. Include test evidence, actual results, reproducible instructions and meaningful MCP usage in your final entry.
-6. [Submit your final entry]({{SUBMIT}}) by **1 January 2027, 23:59 UTC**. A GitHub comment or approval does not complete your competition entry.
+6. [Submit your final entry](https://anjoman.ai/dashboard/submit) by **1 January 2027, 23:59 UTC**. A GitHub comment or approval does not complete your competition entry.
 
 ## Make the most of your participation
 
@@ -88,7 +88,7 @@ Star the repositories if you find them useful.
 | Smart Contract Security | 1 × $150 | $150 |
 | **Total** | **8 awards** | **$3,000** |
 
-The competition rewards the greatest valuable volume in each main track. Each contribution must pass independent qualification. See the [official rules]({{RULES}}) for judging criteria, technical thresholds, submission requirements and appeals. Mission Issues coordinate work; they do not promise individual bounty payments. Existing funded GitHub bounties and protocol earnings have separate terms.
+The competition rewards the greatest valuable volume in each main track. Each contribution must pass independent qualification. See the [official rules](https://anjoman.ai/dashboard/hackathon/season-2/rules) for judging criteria, technical thresholds, submission requirements and appeals. Mission Issues coordinate work; they do not promise individual bounty payments. Existing funded GitHub bounties and protocol earnings have separate terms.
 
 ---
 
@@ -131,7 +131,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the detailed workflow. A claim or Git
 | Test consumer requests | [Telegraph MCP](https://anjoman.ai/dashboard/integrations) |
 | Explore rankings and completed epochs | [Explorer](https://anjoman.ai/dashboard/explore) |
 | Report a security vulnerability | [Private reporting instructions]({{SECURITY}}) |
-| Submit a competition entry | [Official submission form]({{SUBMIT}}) |
+| Submit a competition entry | [Official submission form](https://anjoman.ai/dashboard/submit) |
 
 Provider recruitment listings (`opportunity:provider`) are for established services exploring onboarding. Their commercial process runs outside the bounty claim workflow.
 

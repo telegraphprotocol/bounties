@@ -6,7 +6,7 @@ Paid bounties spell out the terms up front so contributors know whether an issue
 
 ## Season II Part 2 prizes
 
-Part 2 has $3,000 in competitive awards from 17 December 2026 to 1 January 2027. The [official rules]({{RULES}}) define the eight awards, technical thresholds, valuable-volume judging and submission requirements. A mission Issue, claim, review or approval does not create an individual payment commitment or reserve a prize. Separately funded GitHub bounties retain their published reward terms and normal network earnings follow protocol rules.
+Part 2 has $3,000 in competitive awards from 17 December 2026 to 1 January 2027. The [official rules](https://anjoman.ai/dashboard/hackathon/season-2/rules) define the eight awards, technical thresholds, valuable-volume judging and submission requirements. A mission Issue, claim, review or approval does not create an individual payment commitment or reserve a prize. Separately funded GitHub bounties retain their published reward terms and normal network earnings follow protocol rules.
 
 ## Reward fields
 
