@@ -142,14 +142,16 @@ if cmd=='next':
     if not shutil.which('gh'):
         print('Install/authenticate GitHub CLI for live bounty listing. Static catalogue still works with ./tb map/search/intent.'); raise SystemExit(2)
     try:
-        raw=gh('issue','list','--state','open','--label','status:open','--limit','100','--json','number,title,labels,url',capture=True)
+        raw=gh('issue','list','--state','open','--limit','200','--json','number,title,labels,url',capture=True)
         issues=json.loads(raw)
     except Exception:
         print('Could not read Issues. Run: gh auth login'); raise SystemExit(2)
     def pri(it):
         labels={x['name'] for x in it['labels']}
         return (0 if 'priority:p0' in labels else 1 if 'priority:p1' in labels else 2, 0 if 'good first bounty' in labels else 1, it['number'])
-    issues=[it for it in issues if 'opportunity:provider' not in {x['name'] for x in it['labels']}]
+    # /claim accepts open, claimed and review: several people can work on one Issue.
+    claimable={'status:open','status:claimed','status:review'}
+    issues=[it for it in issues if {x['name'] for x in it['labels']}&claimable and 'opportunity:provider' not in {x['name'] for x in it['labels']}]
     issues.sort(key=pri)
     if not issues: print('No open claimable bounties.'); raise SystemExit()
     for it in issues[:25]:

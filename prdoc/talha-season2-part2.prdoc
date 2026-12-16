@@ -1,0 +1,129 @@
+Base: `main` @ `d0789fe` (the branch every workflow and the bot run from). PR: `talha/season2-part2` -> `main`.
+
+# Season II Part 2 board and four bot fixes
+
+## 1. Problem
+
+1. **Commands followed by a line break were ignored.** The workflow gate accepted `/claim` alone or a command followed by
+   a space. `/progress` + new line + update never reached the bot: 130 of 987 command comments on the 15 mission Issues
+   (60 `/claim`, 49 `/progress`, 21 `/submit`, 36 people) got no reply and were not recorded.
+2. **The 48-hour warning came once per claim.** It was keyed on the claim time. Claim on day 0, `/progress` on day 2.5,
+   then silence: released on day 5.5 with no warning. Same after `/changes`.
+3. **`./tb next` hid 15 of 18 missions.** It listed `status:open` only; the 15 missions are in `status:review`, where
+   `/claim` still works.
+4. **Part 2 (17 Dec 2026 - 1 Jan 2027, $3,000, 18 missions) was not on the board.** The README still led with the
+   original competition; missions 16-18 (#266-#268, created 16 Dec) were not in the catalogue.
+5. Multi-line `/submit` and `/progress` text was flattened into one line in the bot's record.
+
+## 2. Fix
+
+1. `.github/workflows/bounty-commands.yml`: start the job for any comment beginning with `/`; `bounty_commands.js`
+   already reads the command and ignores anything else.
+2. `scripts/stale_claims.js`: key the warning on the last progress. In the first window that equals the claim time, so
+   existing warning records still match.
+3. `tb next`: read open Issues and keep `status:open`, `status:claimed` and `status:review`.
+4. README sections, `CONTRIBUTING.md`, `docs/DEMAND_INTAKE.md`, `docs/REWARDS.md`: Ahmed's Part 2 copy, verbatim.
+   `catalog/missions.json` +3 missions (from the handoff's "Published Intent leads"), `used_by_missions` for their
+   families, mission count 15 -> 18 in `validate_catalog.py`, `generate_docs.py`, `bootstrap_github.sh` and three docs;
+   generated docs rebuilt. Security row links to `SECURITY.md`; the prize table carries the handoff's "scope pending" line.
+5. `scripts/bounty_commands.js`: the payload is the text after the command, as written.
+
+## 3. Flow
+
+```mermaid
+flowchart TD
+  subgraph Before
+    A1["/progress + new line + update"] --> B1{"workflow gate: exact '/claim' or 'cmd + space'"}
+    B1 -- no match --> C1["job never runs: no reply, nothing recorded"]
+  end
+  subgraph After
+    A2["/progress + new line + update"] --> B2{"gate: starts with '/'"}
+    B2 --> C2["bounty_commands.js: known command?"]
+    C2 -- yes --> D2["progress recorded, labels updated"]
+    C2 -- no --> E2["exit, nothing changes"]
+  end
+```
+
+Example: `/claim\n\nScope: listing-risk Miner` was ignored; now it records a claim.
+
+```mermaid
+flowchart TD
+  subgraph Before
+    W1["warning keyed on claim time"] --> X1["claim day 0, warned day 2, progress day 2.5"]
+    X1 --> Y1["silent until day 5.5: already warned, so released without warning"]
+  end
+  subgraph After
+    W2["warning keyed on last progress"] --> X2["progress day 2.5 starts a new window"]
+    X2 --> Y2["warned day 4.5, released day 5.5 only if still silent"]
+  end
+```
+
+```mermaid
+flowchart TD
+  subgraph Before
+    T1["./tb next"] --> U1["status:open only"] --> V1["3 missions shown"]
+  end
+  subgraph After
+    T2["./tb next"] --> U2["open, claimed or review"] --> V2["18 missions shown; triage reports still hidden"]
+  end
+```
+
+```mermaid
+flowchart TD
+  subgraph Before
+    R1["README: original Season II, 15 missions"] --> S1["catalogue: 15 missions"]
+  end
+  subgraph After
+    R2["README: Part 2 lead, 18-mission table, tracks, MCP, prizes"] --> S2["catalogue + docs: 18 missions, #266-#268 linked"]
+  end
+```
+
+## 4. Requirements
+
+Done: commands with a line break are processed; one warning per quiet window; `tb next` lists every claimable Issue;
+Part 2 copy in README / CONTRIBUTING / DEMAND_INTAKE / REWARDS; 18 missions in the catalogue and docs; multi-line
+evidence kept.
+Pending (not in this PR): deleting the 39 outside Issues and "Issues: collaborators only" (repo admin); Issue-template
+contact links (after that setting); Part 2 copy on the Anjoman pages this README links to (Talha Sajid).
+
+## 5. Tests
+
+- `testWorkflowDispatchesSupportedCommands`: adds `/claim` + new line, `/progress` + new line, `/submit` + new line,
+  `/claim <text>`; non-commands are still skipped.
+- `testProgressRejectedForNonClaimantAndShortText`: `/progress` + blank line + text is recorded.
+- `testClaimantCanSubmit`: a two-line evidence list keeps its line breaks.
+- `testEachQuietWindowIsWarned` (new): warned in window 1, progress, 50 quiet hours -> a second warning; a rerun adds none.
+
+Red before green (each checked by restoring the old file): the gate test fails on the old workflow ("workflow must
+dispatch /claim"); `testEachQuietWindowIsWarned` fails on the old `stale_claims.js`; the evidence-list check fails on the
+old `bounty_commands.js`.
+
+## 6. Tested at
+
+Branch head before this file: `a896148` on `main` `d0789fe`. macOS 26.0.1, Node v24.11.0, Python 3.15.2. Real GitHub
+reads only for `./tb next` (18 missions listed) and `scripts/sync_catalog.py --check` against
+`devnode.telegraphprotocol.com` (134 families, 136 Intents, matching). Bot and stale-claim tests use the repo's mocked
+GitHub client.
+
+- `python3 scripts/prepush.py`: PREPUSH OK. Workflow 43 OK, stale claims 9 OK, reward validation 3 OK, Python 26 OK.
+- Catalogue: 136 Intents in 134 families, 18 missions, 6 seed candidates.
+
+Own mistakes found and fixed: the first catalogue edit put `used_by_missions` in a different key order, which
+`sync_catalog.py --check` reported (fixed, same content); a pattern that skipped `B2B_IDENTITY_ENRICHMENT` (added).
+Not run: the workflows on GitHub Actions; a live multi-account claim test.
+
+## 7. Rollout
+
+Merge to `main`; the workflows read `main`, so the bot fixes apply to every mission at once. No migration, no secret, no
+new permission. Mission Issue bodies and #266-#268 are already live; this PR brings the repo in line with them.
+Known blockers: none for merging. Open PRs touching the same files: #170 (README) will need a small conflict fix;
+dependabot #11 changes a different line of `bounty-commands.yml`.
+
+## Known and left as is
+
+- A command with a leading space (` /claim`) still never starts the job (3 cases seen); the expression language has no trim.
+- Every comment starting with `/` now runs a short job that exits at once for non-commands.
+- `docs/H2.md` still mentions an Apps track; `docs/README.md` still says 103 Intents.
+- Commands already ignored are not replayed: those people need to post again.
+
+No smart-contract changes.

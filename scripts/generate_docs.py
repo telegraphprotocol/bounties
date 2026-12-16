@@ -112,7 +112,7 @@ def render_intents():
 
 
 def render_missions():
-    out = ['# Season II Mission → Intent Map', '', '**15 commercial missions define the end states. Reusable Intents provide the intelligence underneath them.**', '',
+    out = ['# Season II Mission → Intent Map', '', f'**{len(MISSIONS)} commercial missions define the end states. Reusable Intents provide the intelligence underneath them.**', '',
            'Apps build for missions. Miners and Evaluators build for Intents. The same Intent can power many missions.', '']
     off = {x['name'] for x in OFF_NETWORK}
     for i,m in enumerate(MISSIONS,1):

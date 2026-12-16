@@ -82,7 +82,7 @@ Query supplies text and names a target language, asking for translation between 
 
 Contribute question pairs · adapter on `LANGUAGE_TRANSLATION`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=LANGUAGE_TRANSLATION_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+LANGUAGE_TRANSLATION_GENERAL)
 
-**`QUESTION_ANSWERING`** — judgment family · tier existing · H2 missions: Institutional Markets, Legal, Consumer Platform, Personal Agent, Model Economy
+**`QUESTION_ANSWERING`** — judgment family · tier existing · H2 missions: Institutional Markets, Legal, Consumer Platform, Personal Agent, Model Economy, Healthcare & Life Sciences, Science & Engineering
 
 Answers open-domain and context-bounded user queries with cited factual assertions and logical deductions.
 
@@ -96,7 +96,7 @@ Contribute question pairs · adapter on `QUESTION_ANSWERING`. [Add it on Anjoman
 
 Not usable in an on-chain job yet: the intent has no response format.
 
-**`TEXT_SUMMARIZATION`** — judgment family · tier existing · H2 missions: Personal Agent
+**`TEXT_SUMMARIZATION`** — judgment family · tier existing · H2 missions: Personal Agent, Healthcare & Life Sciences
 
 Generates concise, factual executive summaries capturing primary themes of long-form source documents.
 
@@ -124,7 +124,7 @@ Contribute question pairs · adapter on `CHATBOT_CONVERSATION`. [Add it on Anjom
 
 Not usable in an on-chain job yet: the intent has no response format.
 
-**`ENTITY_EXTRACTION`** — judgment family · tier existing · H2 missions: —
+**`ENTITY_EXTRACTION`** — judgment family · tier existing · H2 missions: Healthcare & Life Sciences
 
 Extracts named entities (people, organizations, locations, dates) with character offsets from unstructured text.
 
@@ -464,7 +464,7 @@ Query supplies an order id, receipt or payment reference and asks whether that p
 
 Contribute question pairs · adapter on `COMMERCE_PURCHASE_VERIFY`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=COMMERCE_PURCHASE_VERIFY_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+COMMERCE_PURCHASE_VERIFY_GENERAL)
 
-**`LIVE_SHELF_PRICE`** — judgment family · tier mandatory · H2 missions: Consumer Platform, Consumer Automation
+**`LIVE_SHELF_PRICE`** — judgment family · tier mandatory · H2 missions: Consumer Platform, Consumer Automation, Business & Commerce
 
 Fetches and verifies current live shelf or retail listing prices across online merchant catalogs and marketplaces.
 
@@ -476,7 +476,7 @@ Query names a retail product, SKU or listing and asks what it currently sells fo
 
 Contribute question pairs · adapter on `LIVE_SHELF_PRICE`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=LIVE_SHELF_PRICE_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+LIVE_SHELF_PRICE_GENERAL)
 
-**`SKU_IN_STOCK`** — judgment family · tier mandatory · H2 missions: Consumer Platform, Consumer Automation
+**`SKU_IN_STOCK`** — judgment family · tier mandatory · H2 missions: Consumer Platform, Consumer Automation, Business & Commerce
 
 Confirms real-time stock availability, quantities, and warehouse fulfillment readiness for a given SKU.
 
@@ -488,7 +488,7 @@ Query names a product, SKU or listing and asks whether it is purchasable right n
 
 Contribute question pairs · adapter on `SKU_IN_STOCK`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=SKU_IN_STOCK_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+SKU_IN_STOCK_GENERAL)
 
-**`PURCHASE_ORDER_VERIFY`** — judgment family · tier mandatory · H2 missions: —
+**`PURCHASE_ORDER_VERIFY`** — judgment family · tier mandatory · H2 missions: Business & Commerce
 
 Reconciles enterprise purchase orders with procurement approval workflows, vendor quotas, and budget allocations.
 
@@ -500,7 +500,7 @@ Query names a purchase order and asks whether it exists in the ERP with the stat
 
 Contribute question pairs · adapter on `PURCHASE_ORDER_VERIFY`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=PURCHASE_ORDER_VERIFY_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+PURCHASE_ORDER_VERIFY_GENERAL)
 
-**`VENDOR_VERIFY`** — judgment family · tier mandatory · H2 missions: —
+**`VENDOR_VERIFY`** — judgment family · tier mandatory · H2 missions: Business & Commerce
 
 Audits vendor tax identifiers, compliance credentials, banking details, and sanctions list clearance.
 
@@ -536,7 +536,7 @@ Query supplies an order or purchase context and asks whether it can still be ret
 
 Contribute question pairs · adapter on `RETURN_POLICY_VERIFY`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=RETURN_POLICY_VERIFY_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+RETURN_POLICY_VERIFY_GENERAL)
 
-**`SHIP_RATE_ETA`** — judgment family · tier mandatory · H2 missions: Resources & Agriculture, Commodities, Personal Agent
+**`SHIP_RATE_ETA`** — judgment family · tier mandatory · H2 missions: Resources & Agriculture, Commodities, Personal Agent, Business & Commerce
 
 Calculates and verifies carrier shipping rates, service tiers, and estimated delivery dates for specified zip codes.
 
@@ -700,7 +700,7 @@ Query asks for facility or rack telemetry at a named site: power usage effective
 
 Contribute question pairs · adapter on `DATACENTER_TELEMETRY_VERIFY`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=DATACENTER_TELEMETRY_VERIFY_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+DATACENTER_TELEMETRY_VERIFY_GENERAL)
 
-**`GRID_POWER_PRICE`** — judgment family · tier mandatory · H2 missions: Resources & Agriculture, Autonomous Systems, Mining & Power
+**`GRID_POWER_PRICE`** — judgment family · tier mandatory · H2 missions: Resources & Agriculture, Autonomous Systems, Mining & Power, Science & Engineering
 
 Ingests real-time nodal marginal locational prices (LMP) and day-ahead electricity spot rates from regional grid operators.
 
@@ -739,7 +739,7 @@ Contribute question pairs · adapter on `MINING_HASHPRICE_VERIFY`. [Add it on An
 
 ### Details
 
-**`B2B_IDENTITY_ENRICHMENT`** — judgment family · tier mandatory · H2 missions: Institutional Markets, Personal Agent
+**`B2B_IDENTITY_ENRICHMENT`** — judgment family · tier mandatory · H2 missions: Institutional Markets, Personal Agent, Business & Commerce
 
 Enriches business entity records with corporate tax IDs, headquarters addresses, executive listings, and domain validation.
 
@@ -751,7 +751,7 @@ Query supplies a partial business record - a domain, brand or work email - and a
 
 Contribute question pairs · adapter on `B2B_IDENTITY_ENRICHMENT`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=B2B_IDENTITY_ENRICHMENT_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+B2B_IDENTITY_ENRICHMENT_GENERAL)
 
-**`CONTRACT_OBLIGATION_AUDIT`** — judgment family · tier mandatory · H2 missions: Legal
+**`CONTRACT_OBLIGATION_AUDIT`** — judgment family · tier mandatory · H2 missions: Legal, Business & Commerce
 
 Parses and verifies legal contract milestone deliverables, payment terms, and vendor performance commitments.
 
@@ -763,7 +763,7 @@ Query supplies contract text and asks what obligations it creates - deliverables
 
 Contribute question pairs · adapter on `CONTRACT_OBLIGATION_AUDIT`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=CONTRACT_OBLIGATION_AUDIT_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+CONTRACT_OBLIGATION_AUDIT_GENERAL)
 
-**`DOCUMENT_AUTHENTICITY`** — judgment family · tier mandatory · H2 missions: Stablecoin, Institutional Markets, Legal, Commodities
+**`DOCUMENT_AUTHENTICITY`** — judgment family · tier mandatory · H2 missions: Stablecoin, Institutional Markets, Legal, Commodities, Business & Commerce
 
 Validates digital certificate signatures, notarizations, tamper-evident seals, and document checksum integrity.
 
@@ -775,7 +775,7 @@ Query supplies a document plus its signature, seal or timestamp data and asks wh
 
 Contribute question pairs · adapter on `DOCUMENT_AUTHENTICITY`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=DOCUMENT_AUTHENTICITY_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+DOCUMENT_AUTHENTICITY_GENERAL)
 
-**`INVOICE_LEDGER_RECONCILE`** — judgment family · tier mandatory · H2 missions: —
+**`INVOICE_LEDGER_RECONCILE`** — judgment family · tier mandatory · H2 missions: Business & Commerce
 
 Performs automated 3-way matching between invoice line items, purchase orders, and receiving dock receipts.
 
@@ -827,7 +827,7 @@ Contribute question pairs · adapter on `SERVER_UPTIME_MONITOR`. [Add it on Anjo
 
 Not usable in an on-chain job yet: the intent has no response format.
 
-**`SLA_COMPLIANCE`** — judgment family · tier mandatory · H2 missions: Mining & Power, Consumer Automation
+**`SLA_COMPLIANCE`** — judgment family · tier mandatory · H2 missions: Mining & Power, Consumer Automation, Business & Commerce
 
 Measures operational response and resolution turnaround against contractually agreed enterprise service level agreements.
 
@@ -904,7 +904,7 @@ Query supplies payment-transaction context - amount, merchant category, cardhold
 
 Contribute question pairs · adapter on `TRANSACTION_RISK`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=TRANSACTION_RISK_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+TRANSACTION_RISK_GENERAL)
 
-**`FX_NOW`** — deterministic family · tier mandatory · H2 missions: Stablecoin, Institutional Markets, Commodities, Personal Agent
+**`FX_NOW`** — deterministic family · tier mandatory · H2 missions: Stablecoin, Institutional Markets, Commodities, Personal Agent, Business & Commerce
 
 Provides real-time institutional foreign exchange mid-market rates, spreads, and currency conversion quotes.
 
@@ -1002,7 +1002,7 @@ Contribute question pairs · adapter on `SATELLITE_IMAGERY_ANALYSIS`. [Add it on
 
 ### Details
 
-**`SENSOR_TELEMETRY_VERIFY`** — judgment family · tier mandatory · H2 missions: Resources & Agriculture, Autonomous Systems, Mining & Power
+**`SENSOR_TELEMETRY_VERIFY`** — judgment family · tier mandatory · H2 missions: Resources & Agriculture, Autonomous Systems, Mining & Power, Science & Engineering
 
 Validates edge sensor heartbeat signals, cryptographic payload integrity, and calibration threshold bounds.
 
@@ -1037,7 +1037,7 @@ Query supplies a selfie, liveness capture or video plus an identity document and
 
 Contribute question pairs · adapter on `KYC_BIOMETRIC_LIVENESS`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=KYC_BIOMETRIC_LIVENESS_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+KYC_BIOMETRIC_LIVENESS_GENERAL)
 
-**`SANCTIONS_SCREENING_MATCH`** — judgment family · tier mandatory · H2 missions: Exchange, Stablecoin, Institutional Markets, Legal, Conflict Intelligence, Commodities
+**`SANCTIONS_SCREENING_MATCH`** — judgment family · tier mandatory · H2 missions: Exchange, Stablecoin, Institutional Markets, Legal, Conflict Intelligence, Commodities, Business & Commerce
 
 Screens counterparties and beneficial owners against OFAC, EU, and UN consolidated financial sanctions lists.
 
@@ -1049,7 +1049,7 @@ Query supplies a person, company or wallet and asks whether it appears on OFAC, 
 
 Contribute question pairs · adapter on `SANCTIONS_SCREENING_MATCH`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=SANCTIONS_SCREENING_MATCH_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+SANCTIONS_SCREENING_MATCH_GENERAL)
 
-**`CORPORATE_REGISTRY_LOOKUP`** — judgment family · tier mandatory · H2 missions: Institutional Markets, Legal, Asset Management
+**`CORPORATE_REGISTRY_LOOKUP`** — judgment family · tier mandatory · H2 missions: Institutional Markets, Legal, Asset Management, Business & Commerce
 
 Queries national business registers for incorporation status, registered agent details, and beneficial ownership filings.
 
@@ -1061,7 +1061,7 @@ Query names a company and asks for its official register record: incorporation s
 
 Contribute question pairs · adapter on `CORPORATE_REGISTRY_LOOKUP`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=CORPORATE_REGISTRY_LOOKUP_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+CORPORATE_REGISTRY_LOOKUP_GENERAL)
 
-**`REGULATORY_FILING_MONITOR`** — judgment family · tier mandatory · H2 missions: Legal, Asset Management
+**`REGULATORY_FILING_MONITOR`** — judgment family · tier mandatory · H2 missions: Legal, Asset Management, Business & Commerce
 
 Parses statutory regulatory filings, 10-K/10-Q disclosures, and disclosure updates from financial oversight portals.
 
@@ -1085,7 +1085,7 @@ Contribute question pairs · adapter on `REGULATORY_FILING_MONITOR`. [Add it on 
 
 ### Details
 
-**`CARRIER_SERVICEABILITY`** — judgment family · tier mandatory · H2 missions: —
+**`CARRIER_SERVICEABILITY`** — judgment family · tier mandatory · H2 missions: Business & Commerce
 
 Evaluates freight and courier delivery coverage, weight limits, and hazardous material restrictions for target routes.
 
@@ -1097,7 +1097,7 @@ Query asks whether a carrier will carry a given shipment on a given lane at all:
 
 Contribute question pairs · adapter on `CARRIER_SERVICEABILITY`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=CARRIER_SERVICEABILITY_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+CARRIER_SERVICEABILITY_GENERAL)
 
-**`DELIVERY_WINDOW_VERIFY`** — judgment family · tier mandatory · H2 missions: Consumer Platform, Consumer Automation
+**`DELIVERY_WINDOW_VERIFY`** — judgment family · tier mandatory · H2 missions: Consumer Platform, Consumer Automation, Business & Commerce
 
 Confirms driver dispatch route scheduling, customer delivery appointment slots, and signature requirements.
 
@@ -1109,7 +1109,7 @@ Query asks what delivery appointment window, route slot or signature requirement
 
 Contribute question pairs · adapter on `DELIVERY_WINDOW_VERIFY`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=DELIVERY_WINDOW_VERIFY_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+DELIVERY_WINDOW_VERIFY_GENERAL)
 
-**`PACKAGE_STATUS`** — judgment family · tier mandatory · H2 missions: —
+**`PACKAGE_STATUS`** — judgment family · tier mandatory · H2 missions: Business & Commerce
 
 Tracks real-time parcel checkpoint milestones, courier custody transfers, and delivery progress across logistics carriers.
 
@@ -1121,7 +1121,7 @@ Query supplies a tracking number or shipment reference and asks where the parcel
 
 Contribute question pairs · adapter on `PACKAGE_STATUS`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=PACKAGE_STATUS_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+PACKAGE_STATUS_GENERAL)
 
-**`SHIPMENT_DELAY_RISK`** — judgment family · tier mandatory · H2 missions: —
+**`SHIPMENT_DELAY_RISK`** — judgment family · tier mandatory · H2 missions: Business & Commerce
 
 Assesses predictive delay risk based on customs processing times, port congestion, weather conditions, and transport nodes.
 
@@ -1133,7 +1133,7 @@ Query names a shipment, container or lane in transit and asks for the forward-lo
 
 Contribute question pairs · adapter on `SHIPMENT_DELAY_RISK`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=SHIPMENT_DELAY_RISK_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+SHIPMENT_DELAY_RISK_GENERAL)
 
-**`WAREHOUSE_INVENTORY`** — judgment family · tier mandatory · H2 missions: Autonomous Systems
+**`WAREHOUSE_INVENTORY`** — judgment family · tier mandatory · H2 missions: Autonomous Systems, Business & Commerce
 
 Audits bin and pallet level stock counts, pick-and-pack allocations, and replenishment thresholds in fulfillment centers.
 
@@ -1154,7 +1154,7 @@ Contribute question pairs · adapter on `WAREHOUSE_INVENTORY`. [Add it on Anjoma
 
 ### Details
 
-**`LIVE_PORT_CONGESTION`** — judgment family · tier mandatory · H2 missions: Conflict Intelligence, Resources & Agriculture, Commodities
+**`LIVE_PORT_CONGESTION`** — judgment family · tier mandatory · H2 missions: Conflict Intelligence, Resources & Agriculture, Commodities, Business & Commerce
 
 Measures commercial container port vessel queue wait times, berth occupancy ratios, and dwell day averages.
 
@@ -1186,7 +1186,7 @@ Contribute question pairs · adapter on `VESSEL_TELEMETRY_VERIFY`. [Add it on An
 
 ### Details
 
-**`MACRO_ECONOMIC_INDICATOR`** — judgment family · tier mandatory · H2 missions: Institutional Markets, Conflict Intelligence, Commodities, Mining & Power, Asset Management
+**`MACRO_ECONOMIC_INDICATOR`** — judgment family · tier mandatory · H2 missions: Institutional Markets, Conflict Intelligence, Commodities, Mining & Power, Asset Management, Business & Commerce
 
 Aggregates released central bank interest rates, consumer price index (CPI) updates, and unemployment figures.
 
@@ -1212,7 +1212,7 @@ Contribute question pairs · adapter on `MACRO_ECONOMIC_INDICATOR`. [Add it on A
 
 ### Details
 
-**`CODE_PATCH_VERIFY`** — judgment family · tier mandatory · H2 missions: Model Economy
+**`CODE_PATCH_VERIFY`** — judgment family · tier mandatory · H2 missions: Model Economy, Science & Engineering
 
 Validates that software patch commits compile, resolve targeted defects, and introduce no regression side effects.
 
@@ -1224,7 +1224,7 @@ Query supplies a patch, commit or branch and asks for a mechanical verdict: does
 
 Contribute question pairs · adapter on `CODE_PATCH_VERIFY`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=CODE_PATCH_VERIFY_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+CODE_PATCH_VERIFY_GENERAL)
 
-**`CODE_REVIEW`** — judgment family · tier mandatory · H2 missions: Model Economy
+**`CODE_REVIEW`** — judgment family · tier mandatory · H2 missions: Model Economy, Science & Engineering
 
 Evaluates source code pull requests against internal architectural patterns, maintainability standards, and syntax rules.
 
@@ -1248,7 +1248,7 @@ Query supplies code, dependencies, endpoints or configuration and asks for secur
 
 Contribute question pairs · adapter on `SECURITY_REVIEW`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=SECURITY_REVIEW_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+SECURITY_REVIEW_GENERAL)
 
-**`CODE_GENERATION`** — judgment family · tier existing · H2 missions: Personal Agent, Model Economy
+**`CODE_GENERATION`** — judgment family · tier existing · H2 missions: Personal Agent, Model Economy, Science & Engineering
 
 Generates executable, type-safe code snippets and algorithms meeting specified functional specifications.
 
@@ -1262,7 +1262,7 @@ Contribute question pairs · adapter on `CODE_GENERATION`. [Add it on Anjoman](h
 
 Not usable in an on-chain job yet: the intent has no response format.
 
-**`REGRESSION_VERIFY`** — judgment family · tier mandatory · H2 missions: Model Economy
+**`REGRESSION_VERIFY`** — judgment family · tier mandatory · H2 missions: Model Economy, Science & Engineering
 
 Runs automated test suite executions to confirm backward compatibility across modified service APIs and libraries.
 
@@ -1274,7 +1274,7 @@ Query asks for an automated test suite to be run against a build, service or API
 
 Contribute question pairs · adapter on `REGRESSION_VERIFY`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=REGRESSION_VERIFY_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+REGRESSION_VERIFY_GENERAL)
 
-**`TASK_EXECUTION_QUALITY`** — judgment family · tier mandatory · H2 missions: Personal Agent, Autonomous Systems
+**`TASK_EXECUTION_QUALITY`** — judgment family · tier mandatory · H2 missions: Personal Agent, Autonomous Systems, Science & Engineering
 
 Benchmarks automated job or agent execution outputs against gold-standard rubrics and expected schema constraints.
 
@@ -1481,7 +1481,7 @@ Contribute question pairs · adapter on `SOCIAL_BOT_DETECTION`. [Add it on Anjom
 
 ### Details
 
-**`ACADEMIC_SEARCH`** — judgment family · tier network · H2 missions: —
+**`ACADEMIC_SEARCH`** — judgment family · tier network · H2 missions: Healthcare & Life Sciences, Science & Engineering
 
 #### `ACADEMIC_SEARCH_GENERAL`
 
@@ -1521,7 +1521,7 @@ General knowledge, reasoning, explanation, or conversational question answerable
 
 Contribute question pairs · adapter on `CHAT_COMPLETION`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=CHAT_COMPLETION_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+CHAT_COMPLETION_GENERAL)
 
-**`CONTENT_EXTRACTION`** — judgment family · tier network · H2 missions: —
+**`CONTENT_EXTRACTION`** — judgment family · tier network · H2 missions: Business & Commerce, Healthcare & Life Sciences, Science & Engineering
 
 #### `CONTENT_EXTRACTION_GENERAL`
 
@@ -1581,7 +1581,7 @@ Query includes an actual image or video URL/reference and specifically asks whet
 
 Contribute question pairs · adapter on `DEEPFAKE_DETECTION`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=DEEPFAKE_DETECTION_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+DEEPFAKE_DETECTION_GENERAL)
 
-**`FACT_CHECK`** — judgment family · tier network · H2 missions: —
+**`FACT_CHECK`** — judgment family · tier network · H2 missions: Healthcare & Life Sciences, Science & Engineering
 
 #### `FACT_CHECK_GENERAL`
 
@@ -1681,7 +1681,7 @@ Query asks for current news headlines for a topic or region, as a list rather th
 
 Contribute question pairs · adapter on `NEWS_HEADLINES`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=NEWS_HEADLINES_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+NEWS_HEADLINES_GENERAL)
 
-**`NEWS_SEARCH`** — judgment family · tier network · H2 missions: —
+**`NEWS_SEARCH`** — judgment family · tier network · H2 missions: Business & Commerce
 
 #### `NEWS_SEARCH_GENERAL`
 
@@ -1701,7 +1701,7 @@ Query supplies a transaction hash or names a specific on-chain transaction and a
 
 Contribute question pairs · adapter on `ONCHAIN_TX_LOOKUP`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=ONCHAIN_TX_LOOKUP_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+ONCHAIN_TX_LOOKUP_GENERAL)
 
-**`RESEARCH_QUERY`** — judgment family · tier network · H2 missions: —
+**`RESEARCH_QUERY`** — judgment family · tier network · H2 missions: Healthcare & Life Sciences, Science & Engineering
 
 #### `RESEARCH_QUERY_GENERAL`
 
@@ -1711,7 +1711,7 @@ Query asks a research question and expects an answer supported by citations to s
 
 Contribute question pairs · adapter on `RESEARCH_QUERY`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=RESEARCH_QUERY_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+RESEARCH_QUERY_GENERAL)
 
-**`RESEARCH_SYNTHESIS`** — judgment family · tier network · H2 missions: —
+**`RESEARCH_SYNTHESIS`** — judgment family · tier network · H2 missions: Business & Commerce, Healthcare & Life Sciences, Science & Engineering
 
 #### `RESEARCH_SYNTHESIS_GENERAL`
 
@@ -1881,7 +1881,7 @@ Query names a specific, resolvable location and asks for FUTURE weather conditio
 
 Contribute question pairs · adapter on `WEATHER_FORECAST`. [Add it on Anjoman](https://anjoman.ai/dashboard/eval?intent=WEATHER_FORECAST_GENERAL) · [open bounties](../../../issues?q=is%3Aissue+is%3Aopen+WEATHER_FORECAST_GENERAL)
 
-**`WEB_SEARCH`** — judgment family · tier network · H2 missions: —
+**`WEB_SEARCH`** — judgment family · tier network · H2 missions: Business & Commerce, Healthcare & Life Sciences, Science & Engineering
 
 #### `WEB_SEARCH_GENERAL`
 

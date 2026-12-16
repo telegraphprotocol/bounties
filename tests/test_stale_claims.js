@@ -69,7 +69,8 @@ async function testTrustedRecentProgressKeepsClaim() {
 async function main() {
   const tests = [testForgedProgressDoesNotKeepStaleClaimAlive, testTrustedRecentProgressKeepsClaim,
     testQueuedProgressPreventsRelease, testReleaseFailurePreservesClaim, testScheduledRecoveryRepairsLabels,
-    testFreshProgressOnSecondReadPreventsRelease, testClosedOrReviewIssuesAreNotReleased, testOnlyTheIdleClaimantIsReleased];
+    testFreshProgressOnSecondReadPreventsRelease, testClosedOrReviewIssuesAreNotReleased, testOnlyTheIdleClaimantIsReleased,
+    testEachQuietWindowIsWarned];
   for (const test of tests) {
     await test();
     console.log(`PASS ${test.name}`);
@@ -158,6 +159,26 @@ async function testOnlyTheIdleClaimantIsReleased() {
   const n = h.state.comments.length;
   await runStaleClaims(h);
   assert.strictEqual(h.state.comments.length, n);
+}
+
+// Warned in the first window, then progress, then 50 quiet hours: the second window gets its own warning.
+async function testEachQuietWindowIsWarned() {
+  const progressAt = new Date(Date.now() - 50 * 36e5).toISOString();
+  const h = makeHarness([
+    { user: { login: TRUSTED_BOT_LOGIN }, created_at: '2020-01-01T00:00:00.000Z',
+      body: '<!-- telegraph-claim user="alice" at="2020-01-01T00:00:00.000Z" reward_sha256="none" -->\nClaimed.' },
+    { user: { login: TRUSTED_BOT_LOGIN }, created_at: '2020-01-03T00:00:00.000Z',
+      body: '<!-- telegraph-stale-warning claimant="alice" claimed_at="2020-01-01T00:00:00.000Z" -->\nFirst warning.' },
+    { user: { login: TRUSTED_BOT_LOGIN }, created_at: progressAt,
+      body: `<!-- telegraph-progress user="alice" at="${progressAt}" -->\nProgress.` },
+  ]);
+  await runStaleClaims(h);
+  assert(h.state.comments.some(c => c.body.startsWith(`<!-- telegraph-stale-warning claimant="alice" claimed_at="${progressAt}"`)),
+    'the second quiet window must be warned');
+  assert.strictEqual(parseState(h.state.comments).claimant, 'alice');
+  const n = h.state.comments.length;
+  await runStaleClaims(h);
+  assert.strictEqual(h.state.comments.length, n, 'one warning per window');
 }
 
 main().catch(err => {

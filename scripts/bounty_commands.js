@@ -16,9 +16,10 @@ module.exports = async function runBountyCommand({ github, context }) {
   const raw = String(event?.body || '').trim();
   if (raw.length > 8192) return;
 
-  const [command, ...rest] = raw.split(/\s+/);
+  const [command] = raw.split(/\s+/);
   if (!COMMANDS.has(command)) return;
-  const payload = rest.join(' ').trim();
+  // Keep the text as written, so a list of evidence links stays a list.
+  const payload = raw.slice(command.length).trim();
   const owner = context.repo.owner;
   const repo = context.repo.repo;
   const issue_number = context.issue.number;

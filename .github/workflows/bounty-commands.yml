@@ -13,13 +13,7 @@ jobs:
     if: >-
       github.event.issue.pull_request == null &&
       github.event.comment.user.type == 'User' &&
-      (contains(fromJSON('["/claim","/release","/open","/unblock","/approve","/done"]'), github.event.comment.body) ||
-       startsWith(github.event.comment.body, '/release ') ||
-       startsWith(github.event.comment.body, '/approve ') ||
-       startsWith(github.event.comment.body, '/progress ') ||
-       startsWith(github.event.comment.body, '/submit ') ||
-       startsWith(github.event.comment.body, '/changes ') ||
-       github.event.comment.body == '/block' || startsWith(github.event.comment.body, '/block '))
+      startsWith(github.event.comment.body, '/')
     concurrency:
       group: bounty-state-${{ github.repository }}
       cancel-in-progress: false

@@ -18,7 +18,7 @@ Run `python scripts/generate_docs.py` after changing `catalog/`.
 | Document | What it covers |
 |---|---|
 | [INTENTS.md](INTENTS.md) | All 103 Intents by Category |
-| [MISSIONS.md](MISSIONS.md) | The 15 missions and their Intents |
+| [MISSIONS.md](MISSIONS.md) | The 18 missions and their Intents |
 | [NETWORK_MAP.md](NETWORK_MAP.md) | Which Intents are reused across missions |
 
 ## Integration
