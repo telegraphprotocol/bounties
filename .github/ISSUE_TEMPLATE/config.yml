@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security vulnerability
-    url: https://telegraphprotocol.com/
-    about: Report privately to info@telegraphprotocol.com with subject "[SECURITY] Telegraph vulnerability report"; see SECURITY.md.
+    url: https://github.com/telegraphprotocol/telegraph-contracts/security/advisories/new
+    about: Report contract vulnerabilities privately through GitHub (not by email or in an Issue); see SECURITY.md.
   - name: General Telegraph docs
     url: https://docs.telegraphprotocol.com/
     about: Protocol documentation and integration references.
