@@ -8,7 +8,7 @@
 
 Connect useful, working Miners, develop evaluation adapters and contribute evaluation pool material. Choose a mission, explore what consumers need and work with other contributors to expand what Telegraph can accomplish. Every independently qualified contribution increases your chances of winning.
 
-[Official campaign](https://anjoman.ai/dashboard/hackathon/season-2) · [Rules, judging and prizes](https://anjoman.ai/dashboard/hackathon/season-2/rules) · [Install Telegraph MCP](https://anjoman.ai/dashboard/integrations)
+[Official campaign](https://anjoman.ai/dashboard/hackathon/season-2/part-2) · [Rules, judging and prizes](https://anjoman.ai/dashboard/hackathon/season-2/part-2/rules) · [Install Telegraph MCP](https://anjoman.ai/dashboard/integrations)
 
 ## The 18 mission workspaces
 
@@ -88,9 +88,9 @@ Star the repositories if you find them useful.
 | Smart Contract Security | 1 × $150 | $150 |
 | **Total** | **8 awards** | **$3,000** |
 
-**Smart Contract Security — scope pending.** The challenge will open when the authorised contracts, source revision and private reporting instructions are confirmed. The $150 prize is reserved.
+**Smart Contract Security.** Scope: the contracts in [telegraphprotocol/telegraph-contracts](https://github.com/telegraphprotocol/telegraph-contracts) (`contracts/evm/**` at the commit named in its [SECURITY.md](https://github.com/telegraphprotocol/telegraph-contracts/blob/main/SECURITY.md)) and the Ethereum Sepolia diamond `0x72a70e949362670Bf8bceAd24eFC5b8f950aa08b`. Read the [audit guide](https://github.com/telegraphprotocol/telegraph-contracts/blob/main/AUDIT_GUIDE.md), then [report privately through GitHub](https://github.com/telegraphprotocol/telegraph-contracts/security/advisories/new). Do not use email or a public Issue.
 
-The competition rewards the greatest valuable volume in each main track. Each contribution must pass independent qualification. See the [official rules](https://anjoman.ai/dashboard/hackathon/season-2/rules) for judging criteria, technical thresholds, submission requirements and appeals. Mission Issues coordinate work; they do not promise individual bounty payments. Existing funded GitHub bounties and protocol earnings have separate terms.
+The competition rewards the greatest valuable volume in each main track. Each contribution must pass independent qualification. See the [official rules](https://anjoman.ai/dashboard/hackathon/season-2/part-2/rules) for judging criteria, technical thresholds, submission requirements and appeals. Mission Issues coordinate work; they do not promise individual bounty payments. Existing funded GitHub bounties and protocol earnings have separate terms.
 
 ---
 
@@ -125,14 +125,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the detailed workflow. A claim or Git
 
 | I want to… | Go to |
 |---|---|
-| Enter Part 2 | [Choose a mission](https://anjoman.ai/dashboard/hackathon/season-2/missions) |
+| Enter Part 2 | [Choose a mission](https://anjoman.ai/dashboard/hackathon/season-2/part-2/missions) |
 | Connect a Miner | [Miner integration and registration](https://anjoman.ai/docs/miners/miner-registration) |
 | Contribute evaluation | [Evaluation documentation and submission](https://anjoman.ai/dashboard/eval) |
 | Discover a gap or share a finding | The relevant official mission Issue above |
 | Explore shared technical capabilities | [Canonical Intent catalogue](https://github.com/telegraphprotocol/bounties/blob/main/docs/INTENTS.md) |
 | Test consumer requests | [Telegraph MCP](https://anjoman.ai/dashboard/integrations) |
 | Explore rankings and completed epochs | [Explorer](https://anjoman.ai/dashboard/explore) |
-| Report a security vulnerability | [Private reporting instructions](SECURITY.md) |
+| Report a security vulnerability | [Private reporting instructions](SECURITY.md) · [Contract audit guide](https://github.com/telegraphprotocol/telegraph-contracts/blob/main/AUDIT_GUIDE.md) |
 | Submit a competition entry | [Official submission form](https://anjoman.ai/dashboard/submit) |
 
 Provider recruitment listings (`opportunity:provider`) are for established services exploring onboarding. Their commercial process runs outside the bounty claim workflow.
@@ -157,7 +157,7 @@ Live board commands need the [GitHub CLI](https://cli.github.com/) signed in (`g
 ./tb submit 189 "https://github.com/you/project — live demo and Telegraph receipts"
 ```
 
-The examples illustrate the existing claim workflow. Maintainers must verify the mission Issues accept multiple claims, progress updates and independent submissions before announcing the transition.
+The examples illustrate the existing claim workflow.
 
 ## Rewards
 

@@ -4,19 +4,12 @@
 
 ## Report a vulnerability
 
-Email:
+Report privately through GitHub. Do not use email or public Issues.
 
-**info@telegraphprotocol.com**
+- **Smart contracts (Season II Part 2 Smart Contract Security challenge):** [open a private report in telegraph-contracts](https://github.com/telegraphprotocol/telegraph-contracts/security/advisories/new). Scope, commit and rules are in that repository's [SECURITY.md](https://github.com/telegraphprotocol/telegraph-contracts/blob/main/SECURITY.md); how to audit is in its [AUDIT_GUIDE.md](https://github.com/telegraphprotocol/telegraph-contracts/blob/main/AUDIT_GUIDE.md).
+- **This repository:** [open a private report here](https://github.com/telegraphprotocol/bounties/security/advisories/new), or use the **Security** tab and **Report a vulnerability**. You need to be signed in to GitHub.
 
-Use the subject:
-
-```text
-[SECURITY] Telegraph vulnerability report
-```
-
-In the first message, include the minimum information needed to establish impact. The Telegraph team will coordinate a secure channel for additional material.
-
-If this repository has GitHub private vulnerability reporting enabled, you may use the **Security** tab instead.
+In the first message, include the minimum information needed to establish impact. The Telegraph team replies in the report thread.
 
 ## Scope
 
@@ -26,7 +19,7 @@ In scope for reports to this repository:
 - the evaluation-opportunity and publication scripts (`scripts/*.py`), including any path that could expose private diagnostics, hidden material or the publication key;
 - leaked credentials, keys or private data in the repository or its history.
 
-For the private Telegraph protocol, deployed network components and third-party services, use the same email and the team will route the report.
+For other Telegraph protocol and network components, use the private report above and the team will route it. The Smart Contract Security challenge covers only the contracts in the telegraph-contracts scope.
 
 ## Good-faith research
 

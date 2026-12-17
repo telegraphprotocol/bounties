@@ -55,7 +55,8 @@ def validate_seed():
     for required in ['README.md','LICENSE','SECURITY.md','CONTRIBUTING.md','AGENTS.md','catalog/intents.json','catalog/missions.json','assets/social-preview.png']:
         if not (ROOT/required).exists(): errors.append(f'missing {required}')
     security=(ROOT/'SECURITY.md').read_text(encoding='utf-8') if (ROOT/'SECURITY.md').exists() else ''
-    if 'info@telegraphprotocol.com' not in security: errors.append('SECURITY.md has no private contact')
+    if 'security/advisories/new' not in security: errors.append('SECURITY.md has no private reporting link')
+    if 'info@telegraphprotocol.com' in security: errors.append('SECURITY.md still lists the email')
     seed=json.loads((ROOT/'seed/h2-bounties.json').read_text(encoding='utf-8'))
     pub=[x for x in seed if x.get('publish')]
     if len(pub)<5: errors.append(f'need at least 5 approved publish=true launch bounties; have {len(pub)}')
