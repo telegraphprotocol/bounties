@@ -70,7 +70,7 @@ Every useful, working contribution that passes independent review increases your
 
 ## Get started with Telegraph MCP
 
-Install Telegraph MCP using the [official instructions](https://anjoman.ai/dashboard/integrations). Connect it to a supported client, use it for a real objective in your mission and include reproducible evidence of that request in your submission. Use the supported network and payment mode with a clear spending limit. Keep credentials and private data secure.
+Install Telegraph MCP using the [official instructions](https://anjoman.ai/dashboard/integrations). Connect it to a supported client, use it for a real objective in your mission and include reproducible evidence of that request in your submission. Installing only the Anjoman Skill does not meet this requirement: the request must go through Telegraph MCP, installed from one of the platforms on the [Integrations page](https://anjoman.ai/dashboard/integrations). Use the supported network and payment mode with a clear spending limit. Keep credentials and private data secure.
 
 Explore the official installation and distribution channels. Install and test the integrations relevant to your work, share useful feedback and help other builders get connected.
 
