@@ -92,6 +92,8 @@ Star the repositories if you find them useful.
 
 The competition rewards the greatest valuable volume in each main track. Each contribution must pass independent qualification. See the [official rules](https://anjoman.ai/dashboard/hackathon/season-2/part-2/rules) for judging criteria, technical thresholds, submission requirements and appeals. Mission Issues coordinate work; they do not promise individual bounty payments. Existing funded GitHub bounties and protocol earnings have separate terms.
 
+> **Submission platform:** All bounty submissions must go through [Anjoman - Build, Earn, Evaluate, Explore & Docs](https://anjoman.ai/).
+
 ---
 
 ## Other Telegraph contribution opportunities
