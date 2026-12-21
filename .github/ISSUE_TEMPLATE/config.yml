@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/telegraphprotocol/telegraph-contracts/security/advisories/new
     about: Report contract vulnerabilities privately through GitHub (not by email or in an Issue); see SECURITY.md.
   - name: General Telegraph docs
-    url: https://docs.telegraphprotocol.com/
+    url: https://anjoman.ai/docs
     about: Protocol documentation and integration references.
